@@ -237,7 +237,6 @@
   .pain-point p { margin: 0; font-size: 0.98rem; }
   .pain-point strong { color: var(--navy); }
   .cleanup { scroll-margin-top: 80px; border-top: 1px solid var(--border); }
-  .cleanup .cta-btn { margin-top: 8px; }
 
   .section-label {
     font-size: 0.8rem;
@@ -868,6 +867,7 @@
   </button>
   <div class="nav-links">
     <a href="#tiers">Services</a>
+    <a href="#transactions">Transactions</a>
     <a href="#about">About</a>
     <a href="#contact">Contact</a>
     <a href="https://clients.vistavitals.com" target="_blank" rel="noopener noreferrer" class="nav-client-link">Client Login</a>
@@ -1230,7 +1230,6 @@
     <div>
       <h2>Behind on your books?</h2>
       <p>Whether you're a few months or a few years behind, we catch you up first, then keep you current. Cleanup is quoted up front based on the condition of your books and billed with your first month.</p>
-      <a href="https://calendly.com/carlos-vistavitals/new-meeting" class="cta-btn vv-book" onclick="return vvBook(event)">Book a Discovery Call</a>
     </div>
     <div>
       <div class="pain-point">
@@ -1249,6 +1248,71 @@
         <div class="pain-icon">&#10003;</div>
         <p>Then a clean monthly close, so you don't fall behind again.</p>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRANSACTION SERVICES -->
+<section class="vv-tx" id="transactions">
+  <style>
+    .vv-tx{background:#F7F9FB;border-top:1px solid #E2E8F0;padding:clamp(3.5rem,7vw,5.5rem) clamp(1.25rem,4vw,2rem);scroll-margin-top:80px;}
+    .vv-tx *{box-sizing:border-box;}
+    .vv-tx-wrap{max-width:1120px;margin:0 auto;}
+    .vv-tx-kicker{font-size:.8rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#2E86AB;text-align:center;margin:0 0 12px;}
+    .vv-tx-h{font-family:'Instrument Serif',serif;font-weight:400;color:#1B2A4A;font-size:clamp(2rem,4vw,2.7rem);line-height:1.1;letter-spacing:-.01em;text-align:center;margin:0 0 2.5rem;}
+    .vv-tx-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+    .vv-tx-card{background:#fff;border:1px solid #E5EAF0;border-radius:14px;padding:32px;display:flex;flex-direction:column;}
+    .vv-tx-title{font-size:22px;font-weight:600;color:#1B3A5C;margin:0 0 4px;}
+    .vv-tx-tag{font-family:'Instrument Serif',serif;font-style:italic;font-size:1.2rem;line-height:1.3;color:#2E86AB;margin:0 0 18px;}
+    .vv-tx-card .vv-list{flex:1;}
+    .vv-tx-card .vv-list strong{font-weight:600;}
+    .vv-tx-note{font-size:12px;font-style:italic;line-height:1.5;color:#6A7886;margin:12px 0 0;}
+    .vv-tx-foot{text-align:center;margin-top:32px;}
+    .vv-tx-foot p{font-size:13px;font-style:italic;color:#6A7886;margin:0;}
+    @media (max-width:980px){.vv-tx-grid{grid-template-columns:1fr;}}
+  </style>
+  <div class="vv-tx-wrap">
+    <p class="vv-tx-kicker">Transaction Services</p>
+    <h2 class="vv-tx-h">Buying or selling a business?</h2>
+    <div class="vv-tx-grid">
+
+      <div class="vv-tx-card">
+        <h3 class="vv-tx-title">Quality of Earnings</h3>
+        <p class="vv-tx-tag">What the business really earns.</p>
+        <ul class="vv-list">
+          <li>Adjusted EBITDA, with add-backs tested</li>
+          <li>Proof of cash: deposits tied to the P&amp;L and tax returns</li>
+          <li>Revenue quality and customer concentration</li>
+          <li>Working capital needed at closing</li>
+        </ul>
+      </div>
+
+      <div class="vv-tx-card">
+        <h3 class="vv-tx-title">Business Valuation</h3>
+        <p class="vv-tx-tag">What it&rsquo;s worth, and why.</p>
+        <ul class="vv-list">
+          <li>A value range from comparable deals, multiples and cash flow</li>
+          <li>The add-backs a buyer will accept</li>
+          <li>What drives your multiple</li>
+          <li>What to fix before a sale</li>
+        </ul>
+        <p class="vv-tx-note">For planning and negotiations. Not for SBA, IRS or court use.</p>
+      </div>
+
+      <div class="vv-tx-card">
+        <h3 class="vv-tx-title">M&amp;A Advisory</h3>
+        <p class="vv-tx-tag">Financial deal support, start to close.</p>
+        <ul class="vv-list">
+          <li><strong>Buyers:</strong> deal screen, model, LOI terms, lender package</li>
+          <li><strong>Sellers:</strong> buyer-ready financials and data room</li>
+          <li><strong>Closing:</strong> funds flow and working capital true-up</li>
+          <li><strong>After closing:</strong> clean monthly books</li>
+        </ul>
+      </div>
+
+    </div>
+    <div class="vv-tx-foot">
+      <p>Fixed fee, quoted per engagement.</p>
     </div>
   </div>
 </section>
