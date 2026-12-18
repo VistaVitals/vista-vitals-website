@@ -1228,6 +1228,51 @@
   }
   .vv-widget__btn:last-child { margin-bottom: 0; }
 
+  /* Strategic Finance: the monthly review, read as numbers + what they mean + what we do next */
+  .vv-insight { padding: 8px 0; border-bottom: 1px solid #E5EAF0; }
+  .vv-insight:first-of-type { padding-top: 2px; }
+  .vv-insight__top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #1B3A5C;
+  }
+  .vv-insight__note { font-size: 12px; line-height: 1.45; color: #4A5A6E; margin-top: 2px; }
+  .vv-delta {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    padding: 3px 9px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .vv-delta--good  { background: #D6F0DC; color: #1F6F3F; }
+  .vv-delta--watch { background: #FCEFD0; color: #8A6A1F; }
+  .vv-widget__sub {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.08em;
+    color: #3A8FAD;
+    font-weight: 500;
+    text-transform: uppercase;
+    margin: 14px 0 6px 0;
+  }
+  .vv-bottomline {
+    background: #FFFFFF;
+    border: 1px solid #E5EAF0;
+    border-left: 3px solid #3A8FAD;
+    border-radius: 8px;
+    padding: 9px 12px;
+    font-size: 13px;
+    line-height: 1.5;
+    color: #1B3A5C;
+    text-align: left;
+  }
+
   .vv-section-label {
     font-family: 'DM Mono', monospace;
     font-size: 11px;
@@ -1350,12 +1395,22 @@
       <p class="vv-price__note">Depends on transaction volume and complexity.</p>
       <p class="vv-price__fit">For growth mode: larger volume, more complexity.</p>
 
-      <div class="vv-widget">
+      <div class="vv-widget vv-widget--review">
         <div class="vv-widget__label">This Month's Review</div>
-        <div class="vv-widget__row"><span>Revenue trend</span><span class="vv-widget__pill vv-pill--healthy">UP</span></div>
-        <div class="vv-widget__row"><span>Gross margin</span><span class="vv-widget__pill vv-pill--healthy">STEADY</span></div>
-        <div class="vv-widget__row"><span>Collections</span><span class="vv-widget__pill vv-pill--watch">WATCH</span></div>
-        <div class="vv-widget__row"><span>Next steps</span><span class="vv-widget__pill vv-pill--ready">AGREED</span></div>
+        <div class="vv-insight">
+          <div class="vv-insight__top"><span>Revenue</span><span class="vv-delta vv-delta--good"><span aria-hidden="true">&#9650;</span> 12%</span></div>
+          <div class="vv-insight__note">Two new accounts drove the growth.</div>
+        </div>
+        <div class="vv-insight">
+          <div class="vv-insight__top"><span>Gross margin</span><span class="vv-delta vv-delta--watch"><span aria-hidden="true">&#9660;</span> 2 pts</span></div>
+          <div class="vv-insight__note">Freight costs rose faster than prices.</div>
+        </div>
+        <div class="vv-insight">
+          <div class="vv-insight__top"><span>Days to collect</span><span class="vv-delta vv-delta--watch">52 days</span></div>
+          <div class="vv-insight__note">Up from 41. Three customers are past 60 days.</div>
+        </div>
+        <div class="vv-widget__sub">Bottom line</div>
+        <div class="vv-bottomline">Sales are growing, but thinner margins and slower collections are eroding free cash flow. Worth addressing now.</div>
       </div>
 
       <div class="vv-section-label vv-section-label--feature">Everything in Core Accounting, plus</div>
@@ -1403,11 +1458,11 @@
       <div class="vv-section-label vv-section-label--feature">Everything in Strategic Finance, plus</div>
       <ul class="vv-list">
         <li>CFO partner for your biggest decisions</li>
+        <li>Weekly review call</li>
         <li>Annual budget &amp; plan build</li>
         <li>Pricing strategy &amp; unit economics</li>
         <li>Board &amp; investor-ready reporting</li>
         <li>Custom financial modeling</li>
-        <li>Weekly review call</li>
         <li>Quarterly results meeting</li>
         <li>Quarterly strategy meeting</li>
         <li>Treasury &amp; working capital optimization</li>
